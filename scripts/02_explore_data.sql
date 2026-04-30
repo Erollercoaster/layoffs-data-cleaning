@@ -1,0 +1,3 @@
+SELECT *
+FROM layoffs
+LIMIT 20
