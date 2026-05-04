@@ -1,0 +1,1 @@
+CREATE TABLE layoffs_clean AS SELECT * FROM layoffs_staging;
